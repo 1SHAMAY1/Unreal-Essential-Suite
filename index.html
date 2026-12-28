@@ -7,7 +7,7 @@
     <title>Unreal Essential Suite - Production C++ Frameworks for UE5</title>
     
     <!-- SEO & Metadata -->
-    <meta name="description" content="7 production-grade, network-replicated C++ gameplay frameworks for Unreal Engine 5.3 - 5.8+. Zero-tick architecture, 86 passing tests, and pre-compiled Win64 binaries.">
+    <meta name="description" content="8 production-grade, network-replicated C++ gameplay and editor plugins for Unreal Engine 5.3 - 5.8+. Zero-tick architecture, 110 passing tests, and pre-compiled Win64 binaries.">
     <meta name="keywords" content="Unreal Engine 5, UE5, C++, Gameplay Frameworks, CommonUI, Locomotion, Quests, Inventory, Interaction, Replication, FFastArray">
     <meta name="author" content="Shankharaj Datta">
     <meta name="google-site-verification" content="sbfvggm7xB5TslPbipPCdfZNQTBoqlUJO2c0_lvthAI" />
@@ -18,14 +18,14 @@
     <meta property="og:site_name" content="Unreal Essential Suite">
     <meta property="og:url" content="https://1shamay1.github.io/Unreal-Essential-Suite/">
     <meta property="og:title" content="Unreal Essential Suite - Production C++ Frameworks for UE5">
-    <meta property="og:description" content="Production-ready, authoritative Unreal Engine 5 plugins with zero asset bloat, 86 automated tests, and pre-compiled Win64 binaries.">
+    <meta property="og:description" content="Production-ready, authoritative Unreal Engine 5 plugins with zero asset bloat, 110 automated tests, and pre-compiled Win64 binaries.">
     <meta property="og:image" content="https://1shamay1.github.io/Unreal-Essential-Suite/og-banner.png">
     <meta property="og:image:width" content="1280">
     <meta property="og:image:height" content="640">
-    <meta property="og:image:alt" content="Unreal Essential Suite — 7 Production C++ Plugins for Unreal Engine 5">
+    <meta property="og:image:alt" content="Unreal Essential Suite — 8 Production C++ Plugins for Unreal Engine 5">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Unreal Essential Suite - Production C++ Frameworks for UE5">
-    <meta name="twitter:description" content="7 modular C++ plugins for Unreal Engine 5.3 - 5.8+: Locomotion, Camera, Quest, Interaction, Inventory, CommonUI & Asset Validation.">
+    <meta name="twitter:description" content="8 modular C++ plugins for Unreal Engine 5.3 - 5.8+: Locomotion, Camera, Quest, Interaction, Inventory, CommonUI, Asset Validation & TypeMigrator.">
     <meta name="twitter:image" content="https://1shamay1.github.io/Unreal-Essential-Suite/og-banner.png">
 
     <!-- Structured Data (E-E-A-T / Google Rich Results) -->
@@ -35,7 +35,7 @@
       "@type": "CollectionPage",
       "name": "Unreal Essential Suite",
       "url": "https://1shamay1.github.io/Unreal-Essential-Suite/",
-      "description": "7 modular, production-ready C++ plugins for Unreal Engine 5.3 - 5.8+ featuring 86 automated tests and pre-compiled Win64 binaries.",
+      "description": "8 modular, production-ready C++ plugins for Unreal Engine 5.3 - 5.8+ featuring 110 automated tests and pre-compiled Win64 binaries.",
       "author": {
         "@type": "Person",
         "name": "Shankharaj Datta",
@@ -47,12 +47,13 @@
       },
       "hasPart": [
         { "@type": "SoftwareSourceCode", "name": "Character Locomotion System", "codeRepository": "https://github.com/1SHAMAY1/Plugin-CharacterLocomotionSystem", "programmingLanguage": "C++", "runtimePlatform": "Unreal Engine 5.3 - 5.5" },
-        { "@type": "SoftwareSourceCode", "name": "Enhanced Camera System", "codeRepository": "https://github.com/1SHAMAY1/Plugin-EnhancedCameraSystem", "programmingLanguage": "C++", "runtimePlatform": "Unreal Engine 5.3" },
+        { "@type": "SoftwareSourceCode", "name": "Enhanced Camera System", "codeRepository": "https://github.com/1SHAMAY1/Plugin-EnhancedCameraSystem", "programmingLanguage": "C++", "runtimePlatform": "Unreal Engine 5.8+" },
         { "@type": "SoftwareSourceCode", "name": "Gameplay Quest Framework", "codeRepository": "https://github.com/1SHAMAY1/Plugin-GameplayQuestFramework", "programmingLanguage": "C++", "runtimePlatform": "Unreal Engine 5.8+" },
         { "@type": "SoftwareSourceCode", "name": "Gameplay Interaction Framework", "codeRepository": "https://github.com/1SHAMAY1/Plugin-GameplayInteractionFramework", "programmingLanguage": "C++", "runtimePlatform": "Unreal Engine 5.8+" },
         { "@type": "SoftwareSourceCode", "name": "Gameplay Inventory Framework", "codeRepository": "https://github.com/1SHAMAY1/Plugin-GameplayInventoryFramework", "programmingLanguage": "C++", "runtimePlatform": "Unreal Engine 5.8+" },
         { "@type": "SoftwareSourceCode", "name": "Common Frontend UI", "codeRepository": "https://github.com/1SHAMAY1/Plugin-CommonFrontendUI", "programmingLanguage": "C++", "runtimePlatform": "Unreal Engine 5.8+" },
-        { "@type": "SoftwareSourceCode", "name": "Validate All Assets", "codeRepository": "https://github.com/1SHAMAY1/Plugin-ValidateAllAssets", "programmingLanguage": "C++", "runtimePlatform": "Unreal Engine 5.3 - 5.5" }
+        { "@type": "SoftwareSourceCode", "name": "Validate All Assets", "codeRepository": "https://github.com/1SHAMAY1/Plugin-ValidateAllAssets", "programmingLanguage": "C++", "runtimePlatform": "Unreal Engine 5.8+" },
+        { "@type": "SoftwareSourceCode", "name": "TypeMigrator", "codeRepository": "https://github.com/1SHAMAY1/Plugin-TypeMigrator", "programmingLanguage": "C++", "runtimePlatform": "Unreal Engine 5.8+" }
       ]
     }
     </script>
@@ -167,7 +168,7 @@
 
             <nav class="flex items-center gap-2 sm:gap-4 font-mono text-xs">
                 <a href="#suite-matrix" class="hidden md:inline-block text-text-secondary hover:text-white transition-colors px-2 py-1">
-                    Modules (7)
+                    Modules (8)
                 </a>
                 <a href="#benchmarks" class="hidden md:inline-block text-text-secondary hover:text-white transition-colors px-2 py-1">
                     Architecture Specs
@@ -200,7 +201,7 @@
                 </h1>
                 
                 <p class="text-base sm:text-lg text-text-secondary leading-relaxed mb-8">
-                    A suite of 7 modular, network-replicated C++ frameworks engineered for multiplayer authority, zero tick overhead, and clean decoupled architecture. Tested headlessly with 86 passing automation suites.
+                    A suite of 8 modular, network-replicated C++ gameplay and editor plugins engineered for multiplayer authority, zero tick overhead, and clean decoupled architecture. Tested headlessly with 110 passing automation tests.
                 </p>
 
                 <!-- Command Box -->
@@ -213,7 +214,7 @@
                         </button>
                     </div>
                     <a href="#suite-matrix" class="px-5 py-2.5 rounded bg-white hover:bg-zinc-200 text-black font-semibold text-xs font-mono uppercase tracking-wider text-center transition-colors">
-                        Browse 7 Modules
+                        Browse 8 Modules
                     </a>
                 </div>
             </div>
@@ -221,14 +222,14 @@
             <!-- Global Live Telemetry Counters -->
             <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-16 pt-8 border-t border-border-subtle font-mono">
                 <div class="p-4 rounded bg-surface-0/60 border border-border-subtle">
-                    <div class="text-2xl sm:text-3xl font-bold font-display text-white mb-1">7</div>
+                    <div class="text-2xl sm:text-3xl font-bold font-display text-white mb-1">8</div>
                     <div class="text-xs text-text-muted uppercase tracking-wider">Independent Plugins</div>
                     <div class="text-[11px] text-text-secondary mt-1">Pre-compiled Win64 Included</div>
                 </div>
                 <div class="p-4 rounded bg-surface-0/60 border border-border-subtle">
-                    <div class="text-2xl sm:text-3xl font-bold font-display text-engine-emerald mb-1">86</div>
+                    <div class="text-2xl sm:text-3xl font-bold font-display text-engine-emerald mb-1">110</div>
                     <div class="text-xs text-text-muted uppercase tracking-wider">Automated Tests</div>
-                    <div class="text-[11px] text-text-secondary mt-1">40 Interaction &middot; 33 Quest &middot; 13 Inv</div>
+                    <div class="text-[11px] text-text-secondary mt-1">40 Int &middot; 33 Quest &middot; 13 Inv &middot; 11 Val &middot; 8 Cam &middot; 5 TM</div>
                 </div>
                 <div class="p-4 rounded bg-surface-0/60 border border-border-subtle">
                     <div class="text-2xl sm:text-3xl font-bold font-display text-white mb-1">100%</div>
@@ -340,11 +341,11 @@
                  data-category="gameplay" data-keywords="camera ads sprint fov stack priority collision gas gameplay tags ue5.3">
                 <div>
                     <div class="flex items-center justify-between gap-2 mb-4">
-                        <span class="font-mono text-[11px] px-2 py-0.5 rounded border border-border-subtle text-text-secondary bg-surface-1">
-                            UE 5.3
+                        <span class="font-mono text-[11px] px-2 py-0.5 rounded border border-engine-blue/30 text-engine-blue bg-engine-blue/10">
+                            UE 5.8+
                         </span>
-                        <span class="font-mono text-[11px] px-2 py-0.5 rounded border border-white/20 text-white font-medium">
-                            Pre-Compiled Win64
+                        <span class="font-mono text-[11px] px-2 py-0.5 rounded border border-engine-emerald/30 text-engine-emerald bg-engine-emerald/10 font-medium">
+                            8/8 Tests Passing
                         </span>
                     </div>
 
@@ -595,11 +596,11 @@
                  data-category="tooling" data-keywords="validate assets linter editor utility prefix suffix auto-fix assetregistry ue5.3 ue5.4 ue5.5">
                 <div>
                     <div class="flex items-center justify-between gap-2 mb-4">
-                        <span class="font-mono text-[11px] px-2 py-0.5 rounded border border-border-subtle text-text-secondary bg-surface-1">
-                            UE 5.3 &ndash; 5.5
+                        <span class="font-mono text-[11px] px-2 py-0.5 rounded border border-engine-blue/30 text-engine-blue bg-engine-blue/10">
+                            UE 5.8+
                         </span>
-                        <span class="font-mono text-[11px] px-2 py-0.5 rounded border border-white/20 text-white font-medium">
-                            Level Editor Toolbar
+                        <span class="font-mono text-[11px] px-2 py-0.5 rounded border border-engine-emerald/30 text-engine-emerald bg-engine-emerald/10 font-medium">
+                            11/11 Tests Passing
                         </span>
                     </div>
 
@@ -633,6 +634,55 @@
                         Inspect Specs
                     </button>
                     <a href="https://github.com/1SHAMAY1/Plugin-ValidateAllAssets" target="_blank" rel="noopener noreferrer" 
+                       class="px-2.5 py-1.5 rounded text-text-secondary hover:text-white hover:bg-surface-1 transition-colors">
+                        Repo
+                    </a>
+                </div>
+            </div>
+
+            <!-- 8. TypeMigrator -->
+            <div class="plugin-card group flex flex-col justify-between p-6 rounded-lg bg-surface-0 border border-border-subtle hover:border-border-medium transition-all duration-200"
+                 data-category="tooling" data-keywords="typemigrator blueprint json dumper cpp converter struct enum migration ue5.8 editor">
+                <div>
+                    <div class="flex items-center justify-between gap-2 mb-4">
+                        <span class="font-mono text-[11px] px-2 py-0.5 rounded border border-engine-blue/30 text-engine-blue bg-engine-blue/10">
+                            UE 5.8+
+                        </span>
+                        <span class="font-mono text-[11px] px-2 py-0.5 rounded border border-engine-emerald/30 text-engine-emerald bg-engine-emerald/10 font-medium">
+                            5/5 Tests Passing
+                        </span>
+                    </div>
+
+                    <h3 class="font-display text-xl font-bold text-white mb-2 group-hover:text-zinc-200 transition-colors">
+                        <a href="https://github.com/1SHAMAY1/Plugin-TypeMigrator" target="_blank" rel="noopener noreferrer" class="hover:underline">
+                            TypeMigrator
+                        </a>
+                    </h3>
+
+                    <p class="text-xs text-text-secondary leading-relaxed mb-6">
+                        Editor-only UE 5.8+ utility migrating <code class="text-white font-mono">UserDefinedStruct</code> / <code class="text-white font-mono">Enum</code> assets to native C++, dumping Blueprints to AI-ready Schema v2 JSON, rebuilding Tier 1 Blueprints, and exporting C++ class scaffolds.
+                    </p>
+
+                    <!-- Feature Tags -->
+                    <div class="flex flex-wrap gap-1.5 mb-6">
+                        <span class="font-mono text-[10px] px-2 py-0.5 rounded bg-surface-1 border border-border-subtle text-text-secondary">Schema v2 JSON</span>
+                        <span class="font-mono text-[10px] px-2 py-0.5 rounded bg-surface-1 border border-border-subtle text-text-secondary">BP &harr; C++ / JSON</span>
+                        <span class="font-mono text-[10px] px-2 py-0.5 rounded bg-surface-1 border border-border-subtle text-text-secondary">Editor-Only</span>
+                    </div>
+
+                    <!-- Key C++ Classes -->
+                    <div class="p-3 rounded bg-surface-1/70 border border-border-subtle font-mono text-[11px] text-text-muted mb-6">
+                        <span class="text-text-secondary block mb-1">Core Class Interface:</span>
+                        <code class="text-white">FBlueprintDumper</code><br>
+                        <code class="text-zinc-400">FBlueprintRebuilder / CppExporter</code>
+                    </div>
+                </div>
+
+                <div class="pt-4 border-t border-border-subtle flex items-center justify-between gap-2 font-mono text-xs">
+                    <button onclick="openSpecModal('typemigrator')" class="px-3 py-1.5 rounded border border-border-medium bg-surface-1 hover:border-white text-white transition-colors">
+                        Inspect Specs
+                    </button>
+                    <a href="https://github.com/1SHAMAY1/Plugin-TypeMigrator" target="_blank" rel="noopener noreferrer" 
                        class="px-2.5 py-1.5 rounded text-text-secondary hover:text-white hover:bg-surface-1 transition-colors">
                         Repo
                     </a>
@@ -914,7 +964,7 @@ public:
             },
             camera: {
                 title: "Enhanced Camera System (ECS)",
-                engine: "UE 5.3",
+                engine: "UE 5.8+",
                 testBadge: "Data-Driven Stack",
                 repo: "https://github.com/1SHAMAY1/Plugin-EnhancedCameraSystem",
                 desc: "A modular, high-performance, runtime-switchable camera framework for Unreal Engine 5.3. Completely decouples camera behaviors from character blueprints with a prioritized push/pop camera stack.",
@@ -1070,8 +1120,8 @@ UISubsystem->PushFrontendWidget(
             },
             linter: {
                 title: "Validate All Assets",
-                engine: "UE 5.3 | 5.4 | 5.5",
-                testBadge: "Editor Utility Linter",
+                engine: "UE 5.8+",
+                testBadge: "11/11 Tests Passing",
                 repo: "https://github.com/1SHAMAY1/Plugin-ValidateAllAssets",
                 desc: "A lightweight, 1-click Editor Utility plugin recursively auditing your /Game directory for missing references, broken dependencies, and naming convention violations with automated prefix and suffix correction.",
                 highlights: [
@@ -1097,6 +1147,36 @@ Missing References:      0
 Missing Prefixes:       14 (Fixed: 14)
 Missing Suffixes:        3 (Fixed: 3)`,
                 install: "git clone https://github.com/1SHAMAY1/Plugin-ValidateAllAssets.git"
+            },
+            typemigrator: {
+                title: "TypeMigrator",
+                engine: "UE 5.8+ (Editor-Only)",
+                testBadge: "5/5 Tests Passing",
+                repo: "https://github.com/1SHAMAY1/Plugin-TypeMigrator",
+                desc: "Editor-only C++ utility migrating UserDefinedStruct and UserDefinedEnum assets to native C++ headers, dumping Blueprints to AI-ready Schema v2 JSON, rebuilding Tier 1 Blueprints from JSON, and exporting Tier 1 C++ class scaffolds.",
+                highlights: [
+                    "Safe C++ header generation: field-by-field operator== and HashCombine GetTypeHash (omits hash for TArray/TMap/TSet/FText) with primitive defaults and escaped DisplayName metadata.",
+                    "AI-ready Schema v2 Blueprint JSON dumper capturing CDOOverrides, full CDODefaults, SCS components, PinSubCategory, full SubCategoryObject paths, map PinValueType, and K2Node metadata.",
+                    "Tier 1 JSON-to-Blueprint rebuilder (-mode=rebuild) preserving variables, containers, PinSubCategory (UE 5.8 PC_Real), and component templates.",
+                    "Tier 1 Blueprint-to-C++ exporter (-mode=tocpp) generating .h/.cpp class scaffolds with forward-declared components, UPROPERTY fields, and function stubs.",
+                    "Headless CI ready via UnrealEditor-Cmd.exe with LogTypeMigrator and automatic dialog suppression under FApp::IsUnattended()."
+                ],
+                flow: `[Editor Toolbar or UnrealEditor-Cmd.exe -run=TypeMigrator]
+  ├── -mode=export   → MigratedEnums.h / MigratedStructs.h
+  ├── -mode=remap    → Remap BP refs & remove old assets
+  ├── -mode=dump     → Saved/BlueprintDump/*.json (Schema v2)
+  ├── -mode=rebuild  → JSON → Tier 1 Blueprint asset
+  └── -mode=tocpp    → Blueprint → .h / .cpp C++ scaffold`,
+                code: `// Headless Blueprint dump (Schema v2):
+UnrealEditor-Cmd.exe "YourProject.uproject" ^
+  -run=TypeMigrator -mode=dump ^
+  -unattended -nopause -stdout -NoLoadingScreen
+
+// Export C++ class scaffold from a Blueprint:
+UnrealEditor-Cmd.exe "YourProject.uproject" ^
+  -run=TypeMigrator -mode=tocpp ^
+  -input=/Game/BP_MyActor -unattended -nopause`,
+                install: "git clone https://github.com/1SHAMAY1/Plugin-TypeMigrator.git TypeMigrator"
             }
         };
 

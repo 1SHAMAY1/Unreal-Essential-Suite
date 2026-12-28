@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-gold.svg)](LICENSE)
 [![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-5.3%20--%205.5%20|%205.8%2B-black.svg?logo=unrealengine)](https://www.unrealengine.com)
-[![Status](https://img.shields.io/badge/Status-Production%20Ready-brightgreen.svg)]()
+[![Verified Tests](https://img.shields.io/badge/Tests-110%20Passing-brightgreen.svg)]()
 
 ---
 
@@ -15,12 +15,13 @@ Each module is independently maintained, versioned, and packaged with pre-compil
 | Plugin | Category | Target UE | Architecture | Repository |
 | :--- | :--- | :---: | :---: | :--- |
 | **Plugin-CharacterLocomotionSystem** | Locomotion & Parkour | 5.3 – 5.5 | Replicated C++ / CMC | [1SHAMAY1/Plugin-CharacterLocomotionSystem](https://github.com/1SHAMAY1/Plugin-CharacterLocomotionSystem) |
-| **Plugin-EnhancedCameraSystem** | Dynamic Camera Stack | 5.3 | Data-Driven Modifier Stack | [1SHAMAY1/Plugin-EnhancedCameraSystem](https://github.com/1SHAMAY1/Plugin-EnhancedCameraSystem) |
-| **Plugin-GameplayQuestFramework** | Quest State Machine | 5.8+ | Zero-Tick GameplayTags | [1SHAMAY1/Plugin-GameplayQuestFramework](https://github.com/1SHAMAY1/Plugin-GameplayQuestFramework) |
-| **Plugin-GameplayInteractionFramework** | Contextual Interactions | 5.8+ | Authoritative RepNotify | [1SHAMAY1/Plugin-GameplayInteractionFramework](https://github.com/1SHAMAY1/Plugin-GameplayInteractionFramework) |
-| **Plugin-GameplayInventoryFramework** | Replicated Inventory | 5.8+ | FFastArray / MassEntity | [1SHAMAY1/Plugin-GameplayInventoryFramework](https://github.com/1SHAMAY1/Plugin-GameplayInventoryFramework) |
+| **Plugin-EnhancedCameraSystem** | Dynamic Camera Stack | 5.8+ | Data-Driven Modifier Stack (`8/8` tests) | [1SHAMAY1/Plugin-EnhancedCameraSystem](https://github.com/1SHAMAY1/Plugin-EnhancedCameraSystem) |
+| **Plugin-GameplayQuestFramework** | Quest State Machine | 5.8+ | Zero-Tick GameplayTags (`33/33` tests) | [1SHAMAY1/Plugin-GameplayQuestFramework](https://github.com/1SHAMAY1/Plugin-GameplayQuestFramework) |
+| **Plugin-GameplayInteractionFramework** | Contextual Interactions | 5.8+ | Authoritative RepNotify (`40/40` tests) | [1SHAMAY1/Plugin-GameplayInteractionFramework](https://github.com/1SHAMAY1/Plugin-GameplayInteractionFramework) |
+| **Plugin-GameplayInventoryFramework** | Replicated Inventory | 5.8+ | FFastArray / MassEntity (`13/13` tests) | [1SHAMAY1/Plugin-GameplayInventoryFramework](https://github.com/1SHAMAY1/Plugin-GameplayInventoryFramework) |
 | **Plugin-CommonFrontendUI** | CommonUI Menus & Navigation | 5.8+ | CommonUI / EnhancedInput | [1SHAMAY1/Plugin-CommonFrontendUI](https://github.com/1SHAMAY1/Plugin-CommonFrontendUI) |
-| **Plugin-ValidateAllAssets** | Asset Quality & Linting | 5.3 – 5.5 | Editor Utility / Linter | [1SHAMAY1/Plugin-ValidateAllAssets](https://github.com/1SHAMAY1/Plugin-ValidateAllAssets) |
+| **Plugin-ValidateAllAssets** | Asset Quality & Linting | 5.8+ | Incremental Editor Auditor (`11/11` tests) | [1SHAMAY1/Plugin-ValidateAllAssets](https://github.com/1SHAMAY1/Plugin-ValidateAllAssets) |
+| **Plugin-TypeMigrator** | BP ↔ C++ & JSON v2 Dumper | 5.8+ | Editor-Only Migrator (`5/5` tests) | [1SHAMAY1/Plugin-TypeMigrator](https://github.com/1SHAMAY1/Plugin-TypeMigrator) |
 
 ---
 
