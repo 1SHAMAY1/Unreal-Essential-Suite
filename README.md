@@ -44,6 +44,7 @@ Explore interactive demonstrations and documentation on the [Unreal Essential Su
 
 | Guide | Description |
 | :--- | :--- |
+| [RELEASE_NOTES.md](RELEASE_NOTES.md) | `v1.0.0` suite-wide release notes & download links |
 | [CHANGELOG.md](CHANGELOG.md) | Suite release history and verified test totals |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to contribute, code style, and PR checklist |
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Community standards and behavior guidelines |
