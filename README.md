@@ -40,6 +40,16 @@ Pre-compiled Win64 Editor binaries (`.dll` and `.modules`) are included in each 
 
 Explore interactive demonstrations and documentation on the [Unreal Essential Suite Web Portal](https://1shamay1.github.io/Unreal-Essential-Suite/).
 
+## Documentation & Community
+
+| Guide | Description |
+| :--- | :--- |
+| [CHANGELOG.md](CHANGELOG.md) | Suite release history and verified test totals |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | How to contribute, code style, and PR checklist |
+| [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Community standards and behavior guidelines |
+| [SECURITY.md](SECURITY.md) | Private vulnerability reporting |
+| [Discussions](https://github.com/1SHAMAY1/Unreal-Essential-Suite/discussions) | Q&A, showcase, and feature ideas |
+
 ## License
 
 Distributed under the [MIT License](LICENSE). Free for commercial and personal Unreal Engine projects.
