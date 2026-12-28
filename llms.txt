@@ -1,0 +1,31 @@
+# Unreal Essential Suite
+
+> 7 modular, MIT-licensed, zero-asset-bloat C++ gameplay plugins for Unreal Engine 5 (UE 5.3–5.5 and UE 5.8+), created by Shankharaj Datta (1SHAMAY1). Pre-compiled Win64 editor binaries included. 86 verified headless automated tests across the Quest, Interaction, and Inventory frameworks.
+
+- Portal: https://1shamay1.github.io/Unreal-Essential-Suite/
+- Hub Repository: https://github.com/1SHAMAY1/Unreal-Essential-Suite
+- Author: Shankharaj Datta (https://github.com/1SHAMAY1 | https://www.linkedin.com/in/shankharaj-datta-45921a28a/)
+- License: MIT (all 7 plugins + suite hub)
+- Releases: https://github.com/1SHAMAY1/Unreal-Essential-Suite/releases/tag/v1.0.0
+- Discussions & Support: https://github.com/1SHAMAY1/Unreal-Essential-Suite/discussions
+
+## Plugins
+
+### UE 5.8+ Frameworks (Root-Level Plugins)
+
+- [Gameplay Quest Framework](https://github.com/1SHAMAY1/Plugin-GameplayQuestFramework): Zero-tick, authoritative C++ quest, objective, and state-machine framework using inverted GameplayTag event routing (`UGameplayQuestEventSubsystem`), `FFastArraySerializer` dirty-delta replication with zero multicast RPCs, inline `UGameplayQuestDefinition` PrimaryDataAssets, cross-world travel persistence (`UGameplayQuestDataSubsystem`), dual binary/JSON serialization, and 33 headless automation tests.
+- [Gameplay Interaction Framework](https://github.com/1SHAMAY1/Plugin-GameplayInteractionFramework): Authoritative C++ interaction framework with atomic contention locks, leased lock TTL expiration, latency-compensated hold anti-cheat verification, 3-phase async commit transactions, `RepNotify` replication (zero multicast RPCs), cross-level persistence (`UInteractionPersistenceSubsystem`), tag-driven animation notifies, and 40 headless automation tests.
+- [Gameplay Inventory Framework](https://github.com/1SHAMAY1/Plugin-GameplayInventoryFramework): Zero-tick, data-driven C++ inventory, equipment, and world loot framework using polymorphic `UInventoryItemFragment` PrimaryDataAssets, isolated dynamic parameter bags (`FItemDynamicParam`), `FFastArraySerializer` replication (zero multicast RPCs), multi-inventory orchestration, UE 5.8 MassEntity ECS ground loot structs, and 13 headless automation tests.
+- [Common Frontend UI](https://github.com/1SHAMAY1/Plugin-CommonFrontendUI): Modular frontend UI framework built on Epic's CommonUI and Enhanced Input with activatable widget stacks, a data-driven Settings Registry (`UCommonFrontendSettingsRegistry`), keyboard/gamepad key remapping, modal choice dialogues, and a dedicated Slate loading screen module (`CommonFrontendUI_LoadingScreen`).
+
+### UE 5.3 – 5.5 Plugins (Version-Foldered)
+
+- [Character Locomotion System](https://github.com/1SHAMAY1/Plugin-CharacterLocomotionSystem): Network-replicated C++ extension of `UCharacterMovementComponent` for UE 5.3, 5.4, and 5.5 supporting vaulting, mantling, climbing, wall running, sliding, prone, and directional dashing with Epic's Motion Warping and `PrimaryDataAsset` configs.
+- [Enhanced Camera System](https://github.com/1SHAMAY1/Plugin-EnhancedCameraSystem): Data-driven, prioritized push/pop camera stack overriding `APlayerCameraManager::UpdateCamera` for UE 5.3 with `LastCollisionLocation` anti-snapping occlusion caching, frame-rate independent lag smoothing, and GAS/GameplayTag integration.
+- [Validate All Assets](https://github.com/1SHAMAY1/Plugin-ValidateAllAssets): 1-click UE 5.3, 5.4, and 5.5 Editor Utility plugin that recursively audits `/Game` via `IAssetRegistry` for missing references, broken dependencies, and naming convention violations with automated in-place prefix/suffix fixing.
+
+## Architecture Principles
+
+- **Pure C++ & Zero Asset Bloat**: Plugins do not hardcode characters, meshes, textures, or UI templates, giving developers full architectural freedom.
+- **Verified Automated Test Coverage**: 86 `IMPLEMENT_SIMPLE_AUTOMATION_TEST` tests total (40 Interaction + 33 Quest + 13 Inventory).
+- **Drop-In Win64 Binaries**: Every plugin includes pre-compiled Win64 editor binaries (`.dll` + `.modules`) and clean per-version `.zip` downloads in GitHub Releases.
