@@ -13,7 +13,8 @@
     <meta name="google-site-verification" content="sbfvggm7xB5TslPbipPCdfZNQTBoqlUJO2c0_lvthAI" />
     <link rel="canonical" href="https://1shamay1.github.io/Unreal-Essential-Suite/">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <meta name="theme-color" content="#050507">
+    <meta name="theme-color" content="#050507" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Unreal Essential Suite">
     <meta property="og:url" content="https://1shamay1.github.io/Unreal-Essential-Suite/">
@@ -105,7 +106,52 @@
 
     <style>
         :root {
-            color-scheme: dark;
+            color-scheme: light dark;
+        }
+
+        /* Automatic Device Theme — Light Mode */
+        @media (prefers-color-scheme: light) {
+            body {
+                background-color: #F7F7F5;
+                color: #0D0F12;
+            }
+            .bg-void, .bg-void\/90 { background-color: #F7F7F5 !important; }
+            .bg-surface-0, .bg-surface-0\/60, .bg-surface-0\/40 { background-color: #FFFFFF !important; }
+            .bg-surface-1 { background-color: #F0F1F4 !important; }
+            .bg-surface-2 { background-color: #E6E8EE !important; }
+            .text-white { color: #0D0F12 !important; }
+            .text-zinc-200, .text-zinc-300 { color: #1F2430 !important; }
+            .text-text-secondary { color: #4A5162 !important; }
+            .text-text-muted { color: #6B7280 !important; }
+            .border-border-subtle { border-color: rgba(13, 15, 18, 0.12) !important; }
+            .border-border-medium { border-color: rgba(13, 15, 18, 0.22) !important; }
+            .hover\:border-border-medium:hover { border-color: rgba(13, 15, 18, 0.35) !important; }
+            .hover\:border-white:hover { border-color: #0D0F12 !important; }
+            .hover\:text-white:hover { color: #0D0F12 !important; }
+            .bg-white.text-black { background-color: #0D0F12 !important; color: #FFFFFF !important; }
+            .bg-white.text-black:hover { background-color: #272B35 !important; }
+            .tech-grid {
+                background-image:
+                    linear-gradient(to right, rgba(13, 15, 18, 0.05) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(13, 15, 18, 0.05) 1px, transparent 1px);
+            }
+            .island-dock {
+                background: rgba(255, 255, 255, 0.92);
+                border-color: rgba(13, 15, 18, 0.18);
+                box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+            }
+            .island-track { background: rgba(13, 15, 18, 0.14); }
+            .island-fill { background: #0D0F12; }
+            .plugin-card::before {
+                background: radial-gradient(
+                    360px circle at var(--mx, 50%) var(--my, 50%),
+                    rgba(13, 15, 18, 0.05),
+                    transparent 42%
+                );
+            }
+            .hero-schematic { opacity: 0.45; filter: invert(1) hue-rotate(180deg); }
+            ::-webkit-scrollbar-track { background: #F7F7F5; }
+            ::-webkit-scrollbar-thumb { background: #C8CDD8; border-color: #F7F7F5; }
         }
 
         body {
