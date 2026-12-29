@@ -399,17 +399,14 @@
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="max-w-3xl">
-                <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded border border-border-subtle bg-surface-0 font-mono text-xs text-text-secondary mb-6">
-                    <span class="w-1.5 h-1.5 rounded-full bg-engine-emerald animate-pulse"></span>
-                    <span>ENTERPRISE C++ GAMEPLAY INFRASTRUCTURE</span>
-                </div>
+
                 
-                <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white mb-6 leading-tight">
-                    Production Systems for Unreal Engine 5.
+                <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white mb-6 leading-[0.98]">
+                    8 C++ Frameworks for Unreal Engine 5.8
                 </h1>
                 
-                <p class="text-base sm:text-lg text-text-secondary leading-relaxed mb-8">
-                    A suite of 8 modular, network-replicated C++ gameplay and editor plugins engineered for multiplayer authority, zero tick overhead, and clean decoupled architecture. Tested headlessly with 124 passing automation tests.
+                <p class="text-base sm:text-lg text-text-secondary leading-relaxed mb-8 max-w-2xl">
+                    Standalone MIT-licensed gameplay and editor plugins. Zero asset bloat, no cross-dependencies, and 124/124 passing headless tests. Pick only what your project needs.
                 </p>
 
                 <!-- Command Box -->
@@ -459,7 +456,7 @@
         <!-- Filter and Search Header -->
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
             <div>
-                <div class="font-mono text-xs text-text-muted uppercase tracking-widest mb-2">ARCHITECTURAL REPOSITORY</div>
+                <div class="font-mono text-xs text-text-muted uppercase tracking-widest mb-2">MODULES</div>
                 <h2 class="font-display text-3xl font-bold tracking-tight text-white">System Modules & Specifications</h2>
             </div>
 
@@ -489,7 +486,7 @@
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="plugin-grid">
             
             <!-- 1. Character Locomotion System -->
-            <div class="plugin-card group flex flex-col justify-between p-6 rounded-lg bg-surface-0 border border-border-subtle hover:border-border-medium transition-all duration-200"
+            <div class="plugin-card group flex flex-col justify-between p-6 rounded-none bg-surface-0 border border-border-subtle hover:border-border-medium transition-all duration-200"
                  data-category="gameplay" data-keywords="locomotion parkour vault mantle climbing slide prone motion warping replicated ue5.8">
                 <div>
                     <div class="flex items-center justify-between gap-2 mb-4">
@@ -545,7 +542,7 @@
             </div>
 
             <!-- 2. Enhanced Camera System -->
-            <div class="plugin-card group flex flex-col justify-between p-6 rounded-lg bg-surface-0 border border-border-subtle hover:border-border-medium transition-all duration-200"
+            <div class="plugin-card group flex flex-col justify-between p-6 rounded-none bg-surface-0 border border-border-subtle hover:border-border-medium transition-all duration-200"
                  data-category="gameplay" data-keywords="camera ads sprint fov stack priority collision gas gameplay tags ue5.3">
                 <div>
                     <div class="flex items-center justify-between gap-2 mb-4">
@@ -601,7 +598,7 @@
             </div>
 
             <!-- 3. Gameplay Quest Framework -->
-            <div class="plugin-card group flex flex-col justify-between p-6 rounded-lg bg-surface-0 border border-border-subtle hover:border-border-medium transition-all duration-200"
+            <div class="plugin-card group flex flex-col justify-between p-6 rounded-none bg-surface-0 border border-border-subtle hover:border-border-medium transition-all duration-200"
                  data-category="network" data-keywords="quest objectives state machine zero tick tag routing ffastarray network authority tests 33 ue5.8+">
                 <div>
                     <div class="flex items-center justify-between gap-2 mb-4">
@@ -651,7 +648,7 @@
             </div>
 
             <!-- 4. Gameplay Interaction Framework -->
-            <div class="plugin-card group flex flex-col justify-between p-6 rounded-lg bg-surface-0 border border-border-subtle hover:border-border-medium transition-all duration-200"
+            <div class="plugin-card group flex flex-col justify-between p-6 rounded-none bg-surface-0 border border-border-subtle hover:border-border-medium transition-all duration-200"
                  data-category="network" data-keywords="interaction atomic contention repnotify anti-cheat hold verification 3-phase async tests 40 ue5.8+">
                 <div>
                     <div class="flex items-center justify-between gap-2 mb-4">
@@ -701,7 +698,7 @@
             </div>
 
             <!-- 5. Gameplay Inventory Framework -->
-            <div class="plugin-card group flex flex-col justify-between p-6 rounded-lg bg-surface-0 border border-border-subtle hover:border-border-medium transition-all duration-200"
+            <div class="plugin-card group flex flex-col justify-between p-6 rounded-none bg-surface-0 border border-border-subtle hover:border-border-medium transition-all duration-200"
                  data-category="network" data-keywords="inventory equipment loot ffastarray mass entity fragments dynamic parameter bag tests 13 ue5.8+">
                 <div>
                     <div class="flex items-center justify-between gap-2 mb-4">
@@ -751,7 +748,7 @@
             </div>
 
             <!-- 6. Common Frontend UI -->
-            <div class="plugin-card group flex flex-col justify-between p-6 rounded-lg bg-surface-0 border border-border-subtle hover:border-border-medium transition-all duration-200"
+            <div class="plugin-card group flex flex-col justify-between p-6 rounded-none bg-surface-0 border border-border-subtle hover:border-border-medium transition-all duration-200"
                  data-category="tooling" data-keywords="commonui frontend settings registry key remapping loading screen slate enhanced input ue5.8+">
                 <div>
                     <div class="flex items-center justify-between gap-2 mb-4">
@@ -800,7 +797,7 @@
             </div>
 
             <!-- 7. Validate All Assets -->
-            <div class="plugin-card group flex flex-col justify-between p-6 rounded-lg bg-surface-0 border border-border-subtle hover:border-border-medium transition-all duration-200"
+            <div class="plugin-card group flex flex-col justify-between p-6 rounded-none bg-surface-0 border border-border-subtle hover:border-border-medium transition-all duration-200"
                  data-category="tooling" data-keywords="validate assets linter editor utility prefix suffix auto-fix assetregistry ue5.3 ue5.4 ue5.5">
                 <div>
                     <div class="flex items-center justify-between gap-2 mb-4">
@@ -849,7 +846,7 @@
             </div>
 
             <!-- 8. TypeMigrator -->
-            <div class="plugin-card group flex flex-col justify-between p-6 rounded-lg bg-surface-0 border border-border-subtle hover:border-border-medium transition-all duration-200"
+            <div class="plugin-card group flex flex-col justify-between p-6 rounded-none bg-surface-0 border border-border-subtle hover:border-border-medium transition-all duration-200"
                  data-category="tooling" data-keywords="typemigrator blueprint json dumper cpp converter struct enum migration ue5.8 editor">
                 <div>
                     <div class="flex items-center justify-between gap-2 mb-4">
@@ -970,7 +967,7 @@
     <!-- Installation & Setup Guide -->
     <section id="installation" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-border-subtle">
         <div class="max-w-3xl mb-12">
-            <div class="font-mono text-xs text-text-muted uppercase tracking-widest mb-2">INTEGRATION WORKFLOW</div>
+            <div class="font-mono text-xs text-text-muted uppercase tracking-widest mb-2">INSTALL</div>
             <h2 class="font-display text-3xl font-bold tracking-tight text-white mb-4">Quick Installation Guide</h2>
             <p class="text-xs sm:text-sm text-text-secondary leading-relaxed">
                 All plugins are packaged with pre-compiled Win64 editor binaries (<code class="text-white font-mono text-xs">.dll</code> + <code class="text-white font-mono text-xs">.modules</code>), allowing Blueprint-only projects to launch immediately without installing Visual Studio.
@@ -1139,7 +1136,7 @@
                 engine: "UE 5.8+",
                 testBadge: "6/6 Tests Passing",
                 repo: "https://github.com/1SHAMAY1/Plugin-CharacterLocomotionSystem",
-                desc: "An enterprise C++ movement framework extending native UCharacterMovementComponent with fluid parkour, climbing, sliding, and tactical traversal powered by Epic's Motion Warping and PrimaryDataAsset architecture.",
+                desc: "A lightweight C++ movement extension extending native UCharacterMovementComponent with fluid parkour, climbing, sliding, and tactical traversal powered by Epic's Motion Warping and PrimaryDataAsset architecture.",
                 highlights: [
                     "Automated 3-point trace vaulting and mantle with Motion Warping synchronization.",
                     "Freeform vertical climbing with surface normal detection and climb-up ledge exits.",
@@ -1181,7 +1178,7 @@ public:
                     "O(1) prioritized push/pop camera stack via AEnhancedPlayerCameraManager.",
                     "LastCollisionLocation caching prevents harsh camera cuts during geometry occlusion.",
                     "Frame-rate independent delta calculations guarantee smooth tracking at 30, 60, and 120+ FPS.",
-                    "Seamless GAS integration: push ADS/Sprint camera modes on ability activation and pop on end.",
+                    "Works with GAS: push ADS/Sprint camera modes on ability activation and pop on end.",
                     "Zero actor tick overhead by directly overriding UpdateCamera on APlayerCameraManager."
                 ],
                 flow: `[GAS Trigger / Input Action / Cinematic Trigger]
@@ -1207,14 +1204,14 @@ if (AEnhancedPlayerCameraManager* CamMgr = Cast<AEnhancedPlayerCameraManager>(Pl
                 engine: "UE 5.8+ STRICT",
                 testBadge: "33 Tests (100% Pass)",
                 repo: "https://github.com/1SHAMAY1/Plugin-GameplayQuestFramework",
-                desc: "A production-grade, zero-tick, modular, authoritative C++ quest framework engineered for single-player story campaigns, co-op adventures, and high-density MMORPG quest environments.",
+                desc: "A zero-tick, modular C++ quest framework engineered for single-player story campaigns, co-op adventures, and high-density MMORPG quest environments.",
                 highlights: [
                     "Zero-tick inverted tag event routing: objectives subscribe to GameplayTags in UGameplayQuestEventSubsystem.",
                     "Network authority powered by FFastArraySerializer dirty deltas and RepNotify delegates (zero multicast RPCs).",
                     "Quests authored as UGameplayQuestDefinition PrimaryDataAssets with inline instanced objectives.",
                     "UGameplayQuestDataSubsystem preserves active quest portfolios across level streaming and Server Travel.",
                     "Dual persistence engine: compact binary serialization for USaveGame and JSON schema serialization for cloud DBs.",
-                    "33 comprehensive enterprise automation tests passing headlessly with 100% success rate."
+                    "33 automated tests passing headlessly with 100% success rate."
                 ],
                 flow: `[World Event: Enemy Killed / Item Collected]
   └── UGameplayQuestFunctionLibrary::BroadcastKillEvent
