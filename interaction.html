@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gameplay Interaction Framework - Unreal Essential Suite</title>
+
+    <meta name="description" content="Authoritative Unreal Engine 5.8+ C++ interaction framework with atomic contention locks, leased lock TTL expiration, latency-compensated hold anti-cheat verification, 3-phase async commit transactions, and RepNotify replication (zero multicast RPCs).">
+    <meta name="author" content="Shankharaj Datta">
+    <link rel="canonical" href="https://1shamay1.github.io/Unreal-Essential-Suite/interaction.html">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta name="theme-color" content="#050507" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Gameplay Interaction Framework - Unreal Essential Suite">
+    <meta property="og:description" content="Authoritative Unreal Engine 5.8+ C++ interaction framework with atomic contention locks, leased lock TTL expiration, latency-compensated hold anti-cheat verification, 3-phase async commit transactions, and RepNotify replication (zero multicast RPCs).">
+    <meta property="og:url" content="https://1shamay1.github.io/Unreal-Essential-Suite/interaction.html">
+    <meta property="og:image" content="https://1shamay1.github.io/Unreal-Essential-Suite/og-banner.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://1shamay1.github.io/Unreal-Essential-Suite/og-banner.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS (Pre-compiled static stylesheet) -->
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        :root { color-scheme: light dark; }
+        body {
+            background-color: #050507;
+            color: #FFFFFF;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            text-rendering: optimizeLegibility;
+            -webkit-font-smoothing: antialiased;
+        }
+        @media (prefers-color-scheme: light) {
+            body { background-color: #F7F7F5; color: #0D0F12; }
+            .bg-void, .bg-void\/90 { background-color: #F7F7F5 !important; }
+            .bg-surface-0 { background-color: #FFFFFF !important; }
+            .bg-surface-1 { background-color: #F0F1F4 !important; }
+            .text-white { color: #0D0F12 !important; }
+            .text-zinc-400 { color: #5E6578 !important; }
+            .text-text-secondary { color: #4A5162 !important; }
+            .text-text-muted { color: #6B7280 !important; }
+            .border-border-subtle { border-color: rgba(13, 15, 18, 0.12) !important; }
+            .border-border-medium { border-color: rgba(13, 15, 18, 0.22) !important; }
+            .hover\:border-white:hover { border-color: #0D0F12 !important; }
+            .hover\:text-white:hover { color: #0D0F12 !important; }
+            .bg-white.text-black { background-color: #0D0F12 !important; color: #FFFFFF !important; }
+            .bg-white.text-black:hover { background-color: #272B35 !important; }
+            span.bg-white { background-color: #0D0F12 !important; }
+        }
+    </style>
+</head>
+
+<body class="min-h-screen bg-void text-white selection:bg-white selection:text-black font-sans antialiased flex flex-col justify-between">
+
+    <header class="w-full border-b border-border-subtle px-6 py-4 flex items-center justify-between bg-void/90 backdrop-blur-md sticky top-0 z-50">
+        <div class="flex items-center gap-3 min-w-0">
+            <a href="index.html" class="px-2.5 py-1 border border-border-medium hover:border-white font-mono text-xs text-text-secondary hover:text-white transition-colors flex items-center gap-1.5 shrink-0">
+                <span>&larr; Suite</span>
+            </a>
+            <span class="font-mono text-xs text-text-muted">/</span>
+            <span class="font-display font-bold text-sm tracking-tight text-white truncate">Interaction</span>
+        </div>
+        <div class="flex items-center gap-4 font-mono text-xs shrink-0">
+            <a href="camera.html" class="hidden sm:inline text-text-secondary hover:text-white transition-colors">&larr; Camera</a>
+            <a href="inventory.html" class="text-text-secondary hover:text-white transition-colors">Inventory &rarr;</a>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 py-12 flex-1 w-full">
+        <div class="mb-10">
+            <div class="flex flex-wrap items-center gap-2 mb-4 font-mono text-xs">
+                <span class="px-2 py-0.5 border border-border-subtle bg-surface-1 text-white font-semibold">UE 5.8+</span>
+                <span class="px-2 py-0.5 border border-border-subtle bg-surface-1 text-text-secondary">v1.0.0 MIT</span>
+                <span class="px-2 py-0.5 border border-border-subtle bg-surface-1 text-text-secondary">40 Tests</span>
+                <span class="px-2 py-0.5 border border-border-medium text-text-secondary">REPLICATED</span>
+            </div>
+            <h1 class="font-display text-4xl sm:text-5xl font-bold tracking-tight text-white mb-4">
+                Gameplay Interaction Framework
+            </h1>
+            <p class="text-sm sm:text-base text-text-secondary leading-relaxed max-w-3xl">
+                Authoritative Unreal Engine 5.8+ C++ interaction framework with atomic contention locks, leased lock TTL expiration, latency-compensated hold anti-cheat verification, 3-phase async commit transactions, and RepNotify replication (zero multicast RPCs).
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+            <div class="p-6 border border-border-subtle bg-surface-0">
+                <div class="font-mono text-xs text-text-muted mb-4">Highlights</div>
+                <ul class="space-y-3 text-xs sm:text-sm text-text-secondary leading-relaxed">
+                    <li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 bg-white mt-2 shrink-0"></span><span><strong class="text-white">Atomic Contention Locks:</strong> Server atomic lock acquisition with leased TTL expiration and RepNotify state sync (zero multicast RPCs).</span></li>
+                    <li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 bg-white mt-2 shrink-0"></span><span><strong class="text-white">Hold Verification:</strong> Latency-compensated hold anti-cheat validation and 3-phase async commit/rollback transactions.</span></li>
+                    <li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 bg-white mt-2 shrink-0"></span><span><strong class="text-white">Persistence & Animation:</strong> Cross-level persistence via UInteractionPersistenceSubsystem and tag-driven animation notifies.</span></li>
+                    <li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 bg-white mt-2 shrink-0"></span><span><strong class="text-white">Pre-Compiled Win64:</strong> Drop-in UE 5.8 .dll + .modules binaries included (40 headless automation tests).</span></li>
+                </ul>
+            </div>
+
+            <div class="p-6 border border-border-subtle bg-surface-0 flex flex-col justify-between gap-6">
+                <div>
+                    <div class="font-mono text-xs text-text-muted mb-4">Quick Install</div>
+                    <p class="text-xs sm:text-sm text-text-secondary mb-3 leading-relaxed">
+                        Enable GameplayInteractionFramework under Edit > Plugins > Gameplay.
+                    </p>
+                    <div class="p-3 bg-surface-1 border border-border-subtle font-mono text-xs text-white overflow-x-auto">
+                        <code class="text-zinc-400"># Clone into YourProject/Plugins/</code><br>
+                        <code>git clone https://github.com/1SHAMAY1/Plugin-GameplayInteractionFramework.git</code>
+                    </div>
+                    <p class="mt-3 text-xs text-text-muted leading-relaxed">
+                        Standalone C++ backend with zero forced UI, animations, or genre assumptions.
+                    </p>
+                </div>
+
+                <div class="pt-4 border-t border-border-subtle flex flex-wrap items-center gap-3 font-mono text-xs">
+                    <a href="https://github.com/1SHAMAY1/Plugin-GameplayInteractionFramework" target="_blank" rel="noopener noreferrer"
+                       class="px-4 py-2 bg-white text-black font-semibold hover:bg-zinc-200 transition-colors">
+                        View Repository
+                    </a>
+                    <a href="https://github.com/1SHAMAY1/Plugin-GameplayInteractionFramework/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer"
+                       class="px-4 py-2 border border-border-medium hover:border-white text-text-secondary hover:text-white transition-colors">
+                        Download v1.0.0 Zip
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="border-t border-border-subtle py-8 px-6 text-center font-mono text-xs text-text-muted">
+        Unreal Essential Suite &copy; 2026 Shankharaj Datta &middot; MIT License
+    </footer>
+
+</body>
+</html>
