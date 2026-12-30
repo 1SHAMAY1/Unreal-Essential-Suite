@@ -23,42 +23,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        void: '#050507',
-                        surface: {
-                            0: '#0C0E14',
-                            1: '#12151F',
-                            2: '#191D2B',
-                            3: '#22283A'
-                        },
-                        border: {
-                            subtle: 'rgba(255, 255, 255, 0.08)',
-                            medium: 'rgba(255, 255, 255, 0.16)'
-                        },
-                        text: {
-                            primary: '#FFFFFF',
-                            secondary: '#9DA4B5',
-                            muted: '#5E6578'
-                        },
-                        engine: {
-                            emerald: '#22C55E'
-                        }
-                    },
-                    fontFamily: {
-                        display: ['"Space Grotesk"', 'sans-serif'],
-                        mono: ['"JetBrains Mono"', 'monospace'],
-                        sans: ['"Plus Jakarta Sans"', 'sans-serif']
-                    }
-                }
-            }
-        }
-    </script>
+    <!-- Tailwind CSS (Pre-compiled static stylesheet) -->
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body class="min-h-screen bg-void text-white selection:bg-white selection:text-black font-sans antialiased flex flex-col justify-between">
